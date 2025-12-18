@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Environment Variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model Files (Large - don't push to GitHub)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Data Files
+data/*.pdf
+data/*.txt
+data/*.csv
+data/*.xlsx
+
+# Logs and Debug
+*.log
+debug*.txt
+debug*.py
+test_*.py
+*_test.py
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Cache
+.cache/
+*.cache
+
+# Qdrant (if running locally)
+qdrant_storage/
+
+# PyTorch/Transformers Cache
+.transformers_cache/
+.torch/
+
+# Sentence Transformers Cache
+.sentence_transformers/
+
+# Results and Outputs
+results/
+outputs/
+retrieval_results*.txt
